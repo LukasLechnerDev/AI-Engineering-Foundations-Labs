@@ -14,8 +14,10 @@ to buying and running a machine yourself, a VPS gives you:
 - Flexible scaling, up and down
 - No hardware to maintain
 
-You give up some control over the environment, but you also give up a lot of responsibility, which
-makes a VPS much more convenient for our project.
+You give up some control over the hardware, but that also means that we don't need to care about the "hardware-layer" at all. 
+
+This makes a VPS much more convenient.
+There is simply less we need to take care. 
 
 ## What is EC2?
 
